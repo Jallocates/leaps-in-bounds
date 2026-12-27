@@ -1,0 +1,28 @@
+constant: signed-autoconvolution-supremum
+bound: upper
+value: '\frac{45845852894935374305361051811973857280}{31589517376757751351352819919408656881}'
+kind: lean
+lean:
+  url: https://github.com/Jallocates/autoconvolution-lean-records/blob/ecea4f5bcae6ea2e6465f82987ab4fb96da6aaef/lean/LeapsInBounds/Proofs/SignedAutoconv13107200Live.lean
+  theorem: LeapsInBounds.Proofs.SignedAutoconv13107200Live.upper
+submitted_by:
+  github: Jallocates
+  name: Jason Pantano
+date: 2026-12-27
+attestation:
+  by: Jason Pantano
+  checker: https://github.com/daniel-munro/leaps-in-bounds/blob/32eaa539b753c3103d6d06955a8b43cabb7640a6/scripts/check_lean.lean
+  command: lake build LeapsInBounds.Proofs.SignedAutoconv13107200Live && lake env lean --run check_lean.lean chk_all3.json
+  notes: >-
+    Passed unmodified leaps-in-bounds/scripts/check_lean.lean with stdout {},
+    standard axioms [propext, Classical.choice, Quot.sound] only, zero sorry, zero native_decide,
+    default LEAN_NAT_MAX_SIZE.
+notes: >-
+  Refines [See2026-1d] on N=13,107,200 cells via iterated exact-recentered Delta-FFT smooth-max optimization.
+  AI agents (Antigravity / Gemini) assisted with optimization, verification, and Lean 4.36.0 formalization
+  under the direction and review of Jason Pantano.
+  The proof is checked against the statement files in its own repository, which are copies of
+  formal/LeapsInBounds/Statements/ (Autocorrelation.lean, MinimumOverlap.lean, Radical.lean), identical
+  apart from CRLF line endings, so LeapsInBounds.Proofs.SignedAutoconv13107200Live.upper states LeapsInBounds.SignedAutoconvolutionSupremum.RadicalUpperBound directly.
+  Witness, verifiers and Lean sources: https://github.com/Jallocates/autoconvolution-lean-records/tree/ecea4f5bcae6ea2e6465f82987ab4fb96da6aaef
+  Archived record: https://doi.org/10.5281/zenodo.25672440
