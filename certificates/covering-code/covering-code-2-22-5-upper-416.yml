@@ -1,0 +1,37 @@
+constant: covering-code-2-22-5
+bound: upper
+value: 416
+kind: witness
+witness:
+  format: codewords
+  data: |-
+    0000000000000000000000
+    0000000001111101011100
+    0000000010001100010110
+    0000000101111000110111
+    0000010010011001110101
+    0000010011100000011111
+    0000010100010110101110
+    0000010101101011110010
+    0000100110001101001111
+    0000100111110000010011
+    0000110010011011100001
+    0000110011100110111101
+    0000110100010000011000
+  linear:
+  - '1000000011001100100010'
+  - '0100100010001110010010'
+  - '0010110100100001010100'
+  - '0001010100110001001001'
+  - '0000001011000010010110'
+submitted_by:
+  github: Jallocates
+  name: Jason Pantano
+date: 2026-12-27
+notes: >-
+  New record (improving 494 to 416, a reduction of 78 codewords). Found by AI agent (Antigravity) as a union of 13
+  cosets of a binary [22, 5] linear code (r = 17, k = 5, 13 x 32 = 416 codewords): warm-started from a 256-word
+  [22, 8] linear subcode extracted from an r = 15, M_s = 3 Free-Basis FWHT search and extended with 5 cosets of a
+  [22, 5] subcode (16 uncovered syndromes = 512 holes), then jointly optimized over parity-check columns and coset
+  leaders using exact int64 Fast Walsh-Hadamard Transform (FWHT) convolution and PAWS/LAHC local search until 0 of
+  4,194,304 words remained uncovered.
