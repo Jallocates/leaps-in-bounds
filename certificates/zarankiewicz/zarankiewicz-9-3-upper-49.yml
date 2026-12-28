@@ -1,0 +1,20 @@
+constant: zarankiewicz-9-3
+bound: upper
+value: 49
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.ClassicUnv_Zarankiewicz93
+  theorem: LeapsInBounds.Proofs.ClassicUnv_Zarankiewicz93.upper
+submitted_by:
+  github: Jallocates
+  name: Jason Pantano
+date: 2026-12-27
+source: guy-1967
+notes: >-
+  Pure Lean 4.36.0 combinatorial proof of z(9; 3) <= 49 (Guy 1967); together with the
+  existing verified lower bound 49, this settles z(9; 3) = 49. Reduces to 50 ones, bounds
+  row-wise column-degree sums via sharp K_{2,3}-free submatrix bounds including
+  z(8, 6; 2, 3) <= 27, and eliminates the two remaining degree sequences (7,6^3,5^5) and
+  (6^5,5^4) with zero search. Zero sorry, zero native_decide, standard axioms only.
+  Formalized with AI assistance (Antigravity / Gemini) under the direction and
+  verification of Jason Pantano.

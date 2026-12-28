@@ -1,0 +1,20 @@
+constant: coil-in-the-box-6
+bound: upper
+value: 26
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.ClassicUnv_Coil6
+  theorem: LeapsInBounds.Proofs.ClassicUnv_Coil6.upper
+submitted_by:
+  github: Jallocates
+  name: Jason Pantano
+date: 2026-12-27
+source: davies-1965
+notes: >-
+  Pure Lean 4.36.0 proof of the exact upper bound coil(6) <= 26 (Davies 1965), improving
+  the previously verified upper bound 32 by 6 and settling coil(6) = 26 with the existing
+  lower bound 26. Uses Q_6 bipartiteness, hypercube automorphism canonicalization, and
+  three sound kernel-decided (decide +kernel) Nat-bitmask DFS refutations for m >= 30 and
+  the two canonical m = 28 classes. Zero sorry, zero native_decide, standard axioms only.
+  Formalized with AI assistance (Antigravity / Gemini) under the direction and
+  verification of Jason Pantano.

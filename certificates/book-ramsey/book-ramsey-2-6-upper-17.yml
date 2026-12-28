@@ -1,0 +1,20 @@
+constant: book-ramsey-2-6
+bound: upper
+value: 17
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.ClassicUnv_BookRamsey26
+  theorem: LeapsInBounds.Proofs.ClassicUnv_BookRamsey26.upper
+submitted_by:
+  github: Jallocates
+  name: Jason Pantano
+date: 2026-12-27
+source: black-leven-radziszowski-2011
+notes: >-
+  Pure Lean 4.36.0 proof of the exact upper bound R(B_2, B_6) <= 17 (Black, Leven and
+  Radziszowski 2011); together with the existing verified lower bound 17, this settles
+  R(B_2, B_6) = 17. Self-contained Goodman walk-counting and triangle-parity argument
+  forces SRG(17, 8, 1, 6), whose shifted adjacency matrix N = A + I over ZMod 3 satisfies
+  N^2 = 0 (trace 0) contradicting trace(N) = 17 = 2 (mod 3). Zero sorry, zero native_decide,
+  standard axioms only. Formalized with AI assistance (Antigravity / Gemini) under the
+  direction and verification of Jason Pantano.
